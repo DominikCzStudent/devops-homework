@@ -1,0 +1,1 @@
+DevOps to kultura i zbiór praktyk, które integrują rozwój oprogramowania z operacjami. Ich celem jest automatyzacja i integracja procesów pomiędzy zespołami programistów i informatyków. W tym kursie chcę się nauczyć jak nawięcej o DevOps i praktycznym wykorzystywaniu DevOps.
